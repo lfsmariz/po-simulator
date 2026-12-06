@@ -1,0 +1,19 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - modelos:/root/.ollama
+    networks: [inferencia, download]
+  simulador:
+    build: .
+    environment:
+      OLLAMA_URL: http://ollama:11434
+    volumes:
+      - ./runs:/runs
+    networks: [inferencia]
+networks:
+  inferencia:
+    internal: true
+  download: {}
+volumes:
+  modelos: {}
