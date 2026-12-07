@@ -1,0 +1,1 @@
+problema: Aumento de acessos maliciosos que evitam bloqueio por IP. objetivo: Bloquear automaticamente sessões que utilizam IPs e regiões associados a comportamento suspeito. contexto: Com a expansão do sistema, novas ameaças emergem que não são detectadas por mecanismos existentes.

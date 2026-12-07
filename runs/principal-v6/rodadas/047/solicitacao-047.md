@@ -1,0 +1,1 @@
+Problema: Em cenários de falha em múltiplas réplicas, não há mecanismo para priorizar réplicas com maior resiliência. Objetivo: Implementar priorização de réplicas com base em critérios de resiliência e tolerância a falhas. Contexto: Sistemas distribuídos com múltiplas réplicas de sessão podem enfrentar falhas simultâneas, exigindo estratégias de failover adaptativas.

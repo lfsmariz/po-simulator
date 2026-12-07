@@ -1,0 +1,1 @@
+problema: Falhas em sessões podem causar interrupções não detectadas. objetivo: Garantir que falhas sejam identificadas e resolvidas automaticamente. contexto: Sistemas distribuídos com múltiplas réplicas.

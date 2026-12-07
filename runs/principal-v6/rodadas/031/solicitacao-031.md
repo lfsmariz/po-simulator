@@ -1,0 +1,1 @@
+problema: Sessões podem reter mais dados do que o necessário, aumentando riscos de vazamento de informações. objetivo: Reduzir risco de retenção de dados em sessões. contexto: Compliance com LGPD e minimização de dados.

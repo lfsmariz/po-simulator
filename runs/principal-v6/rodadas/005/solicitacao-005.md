@@ -1,0 +1,1 @@
+Problema: Sessões podem ser desativadas em réplicas sem notificação, interrompendo a experiência do usuário. Objetivo: Garantir que sessões sejam detectadas e recuperadas automaticamente em caso de falhas em réplicas. Contexto: Com várias réplicas, uma sessão pode ser desativada em uma instância, mas não em outra, causando inconsistências.

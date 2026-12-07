@@ -1,0 +1,1 @@
+problema: Falta rastreabilidade granular de origem e contexto em eventos de sessão. objetivo: Implementar auditoria detalhada com registro de origem e tempo de acesso para facilitar investigações. contexto: Com o crescimento do sistema, é necessário garantir transparência e responsabilidade em operações de sessão.

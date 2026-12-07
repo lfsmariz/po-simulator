@@ -1,0 +1,1 @@
+problema: usuários não recebem feedback claro sobre o status da sessão em tempo real. objetivo: fornecer notificações contextualizadas para permitir autogestão. contexto: experiência do usuário deve ser transparente e intuitiva em todas as interações.

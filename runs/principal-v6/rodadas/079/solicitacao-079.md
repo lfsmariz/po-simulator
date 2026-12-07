@@ -1,0 +1,1 @@
+problema: Falta visibilidade de SLA por dispositivo e região, dificultando governança e compliance. objetivo: Gerar relatórios de SLA detalhados por dispositivo e região. contexto: Com o crescimento de múltiplas réplicas e dispositivos, é necessário monitorar o desempenho e conformidade em nível granular.

@@ -1,0 +1,1 @@
+problema: Falhas em réplicas podem causar perda de sessões sem notificação. objetivo: Detectar falhas em réplicas e priorizar recuperação em réplicas de baixa latência. contexto: Sistemas distribuídos com múltiplas réplicas de sessão.

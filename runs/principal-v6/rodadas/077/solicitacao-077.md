@@ -1,0 +1,1 @@
+ problema: Falhas parciais podem causar interrupções sem afetar todas as sessões. objetivo: Garantir continuidade operacional com failover seletivo. contexto: Sistemas distribuídos com múltiplas réplicas e sessões ativas.

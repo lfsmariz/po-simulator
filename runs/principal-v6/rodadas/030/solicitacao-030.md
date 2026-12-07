@@ -1,0 +1,1 @@
+problema: sessões podem ser usadas em múltiplos dispositivos sem controle adequado; objetivo: permitir revogação granular por dispositivo para mitigar riscos de segurança; contexto: em ambientes com múltiplas conexões e risco de acesso não autorizado.

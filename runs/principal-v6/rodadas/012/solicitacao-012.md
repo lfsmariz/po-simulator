@@ -1,0 +1,1 @@
+problema: Aumento de tentativas de acesso não autorizado que evitam detecção por métodos tradicionais. objetivo: Identificar padrões de acesso suspeitos em tempo real e alertar os responsáveis. contexto: Sistemas com sessões distribuídas e múltiplas réplicas.

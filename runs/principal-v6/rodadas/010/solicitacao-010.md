@@ -1,0 +1,1 @@
+problema: incidentes críticos podem afetar sessões de forma não controlada; objetivo: permitir revogação seletiva de sessões afetadas; contexto: resposta a incidentes em ambientes distribuídos

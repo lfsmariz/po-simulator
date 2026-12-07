@@ -1,0 +1,1 @@
+problema: Falhas em réplicas podem impactar sessões críticas sem priorização adequada. objetivo: Priorizar recuperação de sessões críticas em falhas de réplicas. contexto: Sistemas distribuídos com múltiplas réplicas de sessão.

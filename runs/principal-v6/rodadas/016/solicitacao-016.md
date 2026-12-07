@@ -1,0 +1,1 @@
+problema: A falta de versionamento de sessão pode causar incompatibilidade entre versões do sistema. objetivo: Permitir que sessões criadas em versões anteriores sejam lidas e usadas em versões posteriores. contexto: Durante a migração para novos formatos de sessão, é necessário preservar a compatibilidade com versões anteriores.

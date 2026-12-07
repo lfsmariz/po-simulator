@@ -1,0 +1,1 @@
+problema: A falta de priorização dinâmica de réplicas pode levar a inconsistências e sobrecarga em ambientes distribuídos. objetivo: Garantir que a sincronização de sessão priorize réplicas com melhor desempenho e segurança. contexto: Em ambientes com múltiplas réplicas, a escolha inadequada de réplicas pode impactar a consistência e a performance do sistema.

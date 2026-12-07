@@ -1,0 +1,1 @@
+problema: dificuldade em identificar múltiplas conexões de um mesmo usuário. objetivo: identificar dispositivos associados a uma sessão. contexto: auditoria e rastreabilidade de sessões em ambientes distribuídos.

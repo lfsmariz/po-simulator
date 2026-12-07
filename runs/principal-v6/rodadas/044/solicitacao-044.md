@@ -1,0 +1,1 @@
+problema: Falta de capacidade de identificar variações inesperadas em métricas de sessão que podem indicar problemas de performance ou segurança. objetivo: Implementar detecção de anomalias em métricas de sessão para permitir resposta proativa. contexto: A observabilidade é crítica para manter sessões estáveis e seguras em ambientes distribuídos.

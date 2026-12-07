@@ -1,0 +1,1 @@
+problema: sessões podem ficar ativas por longos períodos sem atividade, aumentando a carga e o risco de vazamento. objetivo: limitar o tempo de sessão com base na inatividade. contexto: sistemas que exigem ciclo de vida controlado para sessões.

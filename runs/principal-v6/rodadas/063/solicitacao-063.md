@@ -1,0 +1,1 @@
+problema: Identificar padrões de uso de sessões em horários específicos para prevenir abuso e otimizar recursos. objetivo: Monitorar e analisar o uso temporal de sessões para identificar comportamentos anômalos. contexto: Sistemas com alta concorrência exigem gestão eficiente de recursos e prevenção de abuso.

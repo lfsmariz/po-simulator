@@ -1,0 +1,1 @@
+problema: sessões inativas podem consumir recursos e expor dados. objetivo: expor sessões de forma mais eficiente. contexto: em ambientes com alta concorrência e recursos limitados.

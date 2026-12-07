@@ -1,0 +1,1 @@
+problema: Falhas parciais podem afetar sessões críticas de forma desigual. objetivo: Priorizar sessões com maior risco de impacto em caso de falha. contexto: Sistemas distribuídos com múltiplas réplicas.

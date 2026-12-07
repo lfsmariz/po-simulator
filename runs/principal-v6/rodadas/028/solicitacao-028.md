@@ -1,0 +1,1 @@
+problema: A falta de priorização de réplicas na sincronização pode causar inconsistências e atrasos em operações distribuídas. objetivo: Implementar uma sincronização que priorize réplicas com menor latência e maior confiabilidade. contexto: Em um ambiente com múltiplas réplicas, a escolha da réplica para sincronização impacta a consistência e a performance.

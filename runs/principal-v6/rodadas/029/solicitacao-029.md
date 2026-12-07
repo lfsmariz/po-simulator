@@ -1,0 +1,1 @@
+problema: sessões inativas consomem recursos sem contribuir para experiência do usuário. objetivo: expirar sessões que não interagiram recentemente, mantendo sessões ativas com atividade. contexto: foco em eficiência e segurança em ambientes distribuídos.

@@ -1,0 +1,1 @@
+problema: múltiplas sessões simultâneas por usuário podem causar conflitos de acesso. objetivo: limitar o número de sessões ativas por usuário. contexto: crescimento para múltiplas réplicas exige controle de sessões.

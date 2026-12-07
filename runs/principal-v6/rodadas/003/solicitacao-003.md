@@ -1,0 +1,1 @@
+problema: falta de visibilidade sobre ações realizadas em sessões ativas. objetivo: permitir rastrear eventos de sessão para auditoria. contexto: conforme foco em auditoria e rastreabilidade.

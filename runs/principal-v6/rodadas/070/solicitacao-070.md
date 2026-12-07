@@ -1,0 +1,1 @@
+problema: Falta validação mútua em federações de sessão para garantir consistência e segurança. objetivo: Permitir validação de sessões em federações via API de introspecção. contexto: Sistemas federados precisam validar sessões em tempo real para evitar reutilização e garantir conformidade.

@@ -1,0 +1,1 @@
+problema: dados de sessão retidos por mais tempo do que necessário podem violar LGPD. objetivo: alertar sobre retenção excessiva de dados. contexto: sistema já possui mecanismos de limpeza e análise de risco, mas não há monitoramento específico de retenção.

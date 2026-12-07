@@ -1,0 +1,1 @@
+problema: Endereços IP maliciosos podem acessar sessões sem autenticação. objetivo: Bloquear IPs suspeitos para proteger sessões. contexto: Controle de acesso contextual.

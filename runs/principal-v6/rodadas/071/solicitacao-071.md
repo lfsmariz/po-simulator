@@ -1,0 +1,1 @@
+problema: Notificações de eventos de sessão podem ser falsificadas por fontes externas mal-intencionadas. objetivo: Garantir a autenticidade das notificações recebidas via Webhooks. contexto: Sistemas distribuídos dependem de notificações externas para sincronização e segurança.

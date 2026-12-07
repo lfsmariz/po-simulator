@@ -1,0 +1,3 @@
+problema: Falta visibilidade integrada sobre o uso de sessões por região e dispositivo para análise de SLA e governança.
+oobjetivo: Fornecer relatórios detalhados de uso de sessões agrupados por região e dispositivo.
+contexto: Com o crescimento do sistema e a necessidade de governança, é essencial monitorar o uso de sessões em diferentes regiões e dispositivos para garantir conformidade e eficiência.

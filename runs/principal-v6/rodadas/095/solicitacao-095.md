@@ -1,0 +1,3 @@
+problema: A falta de adaptação das políticas de sessão por tenant à variabilidade de carga e risco de segurança.
+oobjetivo: Permitir que políticas de sessão se adaptem dinamicamente às condições de uso e risco em tempo real.
+contexto: Em ambientes multi-tenant com variação de carga e risco, é necessário ajustar políticas de sessão para otimizar recursos e segurança sem comprometer a experiência do usuário.

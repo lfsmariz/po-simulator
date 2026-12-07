@@ -1,0 +1,1 @@
+problema: operadores não possuem visibilidade centralizada das permissões associadas às sessões. objetivo: permitir atribuição dinâmica de funções a operadores para facilitar a gestão de sessões. contexto: operadores precisam ter controle sobre sessões para suporte operacional eficiente.

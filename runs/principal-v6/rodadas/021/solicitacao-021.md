@@ -1,0 +1,1 @@
+problema: Sessões podem ser sequestradas por meio de análise de padrões de navegação de usuários. objetivo: Detectar e bloquear comportamentos anômalos que indicam sequestro de sessão. contexto: Aumento de riscos de segurança em ambientes com múltiplas réplicas e sessões distribuídas.

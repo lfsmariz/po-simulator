@@ -1,0 +1,1 @@
+ problema: Falta de validação mútua em federação de sessões entre tenants. objetivo: Garantir validação mútua de sessões em ambientes multi-tenant via API de introspecção. contexto: Sistemas multi-tenant exigem validação de sessões federadas para evitar fraudes e garantir conformidade.

@@ -1,0 +1,1 @@
+problema: Sessões inativas em dispositivos e regiões específicas podem ocupar recursos desnecessariamente. objetivo: Automatizar a limpeza de sessões com base em padrões de uso por dispositivo e região, otimizando recursos e segurança. contexto: Com o crescimento de múltiplas réplicas e usuários distribuídos, há necessidade de gestão mais refinada de sessões.

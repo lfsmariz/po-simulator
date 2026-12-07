@@ -1,0 +1,1 @@
+problema: Permissões de sessão não são adaptáveis a perfis ou tenants. objetivo: Aplicar políticas de sessão dinâmicas por perfil ou tenant. contexto: Aumento da segmentação de usuários e necessidade de isolamento de sessões em ambientes multi-tenant.

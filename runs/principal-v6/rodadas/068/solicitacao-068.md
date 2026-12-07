@@ -1,0 +1,1 @@
+problema: Sessões podem permanecer ativas após incidentes críticos, colocando em risco a segurança. objetivo: Revogar automaticamente sessões afetadas por incidentes críticos. contexto: O sistema deve reagir a incidentes com medidas de segurança imediatas e granulares.

@@ -1,0 +1,1 @@
+problema: usuários não têm orientação clara sobre como gerenciar sessões ativas. objetivo: fornecer notificações contextualizadas que sugiram ações de autogestão. contexto: experiência do usuário deve ser intuitiva e proativa.

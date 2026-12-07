@@ -1,0 +1,1 @@
+problema: incidentes críticos exigem resposta rápida e específica. objetivo: revogar sessões afetadas de forma granular e automática. contexto: sistemas distribuídos com múltiplas réplicas e alta concorrência.

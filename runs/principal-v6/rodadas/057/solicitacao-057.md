@@ -1,0 +1,1 @@
+problema: Excesso de uso de memória em ambientes com alta concorrência. objetivo: Reduzir o impacto de sessões inativas no uso de memória. contexto: Sistemas com alta concorrência exigem otimização de recursos.

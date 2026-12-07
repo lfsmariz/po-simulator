@@ -1,0 +1,1 @@
+problema: Perda total de sessão em caso de falha de instância. objetivo: Garantir continuidade da sessão mesmo após falha de instância. contexto: Sistemas distribuídos com múltiplas réplicas.

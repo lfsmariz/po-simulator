@@ -1,0 +1,1 @@
+problema: Excesso de uso de memória e armazenamento em cache pode causar degradação de desempenho e limitar escalabilidade. objetivo: Limitar o armazenamento em cache por sessão para otimizar recursos e garantir escalabilidade. contexto: Sistemas com alta concorrência e múltiplas réplicas demandam controle eficiente de memória e armazenamento.

@@ -1,0 +1,1 @@
+problema: A alocação fixa de memória por sessão pode levar a desperdício ou excedente em ambientes com carga variável. objetivo: Atribuir limites de memória por sessão dinamicamente com base em uso e prioridade. contexto: Em ambientes com alta concorrência e variação de uso, é necessário adaptar o consumo de memória para otimizar recursos e evitar falhas.

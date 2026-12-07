@@ -1,0 +1,1 @@
+problema: Acesso a sessões de usuários em regiões geográficas distintas pode gerar riscos de segurança e violação de políticas. objetivo: Restringir o número de sessões ativas por região geográfica para reforçar o controle de acesso contextual. contexto: Com o crescimento do sistema, é necessário aplicar políticas de acesso baseadas em localização para conformidade e segurança.

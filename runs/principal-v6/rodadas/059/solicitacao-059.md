@@ -1,0 +1,1 @@
+problema: Falta visibilidade detalhada sobre o cumprimento de SLA em cada sessão. objetivo: Gerar relatórios de SLA por sessão para avaliação de desempenho e conformidade. contexto: Sistemas distribuídos com múltiplas réplicas e requisições autenticadas exigem métricas de SLA específicas para cada sessão.

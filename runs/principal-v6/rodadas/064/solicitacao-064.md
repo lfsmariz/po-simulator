@@ -1,0 +1,1 @@
+problema: Falta de resposta proativa a anomalias em sessões que não comprometem a segurança, mas impactam a experiência. objetivo: Oferecer alertas contextualizados com sugestão de ação para mitigação de riscos. contexto: Sistemas com alta concorrência e múltiplas réplicas demandam respostas rápidas e informadas.

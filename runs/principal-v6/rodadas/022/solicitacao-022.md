@@ -1,0 +1,1 @@
+problema: usuários podem ter sessões simultâneas em excesso, comprometendo segurança e experiência. objetivo: limitar o número de dispositivos por usuário. contexto: controle de sessões simultâneas é parte do foco temático.

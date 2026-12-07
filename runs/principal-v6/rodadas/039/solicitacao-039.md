@@ -1,0 +1,1 @@
+problema: Sessões inativas podem acumular-se, consumindo recursos e aumentando riscos. objetivo: Implementar automação de limpeza de sessões em ciclos de limpeza programada. contexto: A manutenção contínua de sessões em ambientes distribuídos exige estratégias proativas de gestão de recursos e segurança.

@@ -1,0 +1,1 @@
+problema: Sessões podem ser compartilhadas entre usuários, violando a privacidade e segurança. objetivo: Bloquear automaticamente sessões que detectem múltiplas conexões por usuário. contexto: Em ambientes com alto risco de compartilhamento de credenciais ou sessões.

@@ -1,0 +1,1 @@
+problema: necessidade de restringir sessões por tenant com base em região e atividade para compliance e segurança. objetivo: implementar políticas dinâmicas por tenant que limitam sessões com base em região e padrões de atividade. contexto: sistemas multi-tenant com requisitos de regulamentação regional e gestão de recursos.

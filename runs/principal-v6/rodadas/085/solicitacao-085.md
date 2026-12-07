@@ -1,0 +1,1 @@
+problema: Sessões podem expirar sem alerta, prejudicando a experiência do usuário. objetivo: Informar o usuário sobre a expiração iminente da sessão e sugerir renovação automática. contexto: A experiência do usuário deve ser transparente e intuitiva durante a vida útil da sessão.

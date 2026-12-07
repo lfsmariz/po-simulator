@@ -1,0 +1,1 @@
+problema: Excesso de armazenamento por sessão em regiões com alta demanda. objetivo: Limitar o uso de memória por sessão por região para otimizar desempenho e evitar sobrecarga. contexto: Sistemas distribuídos com múltiplas regiões exigem controle de armazenamento por região para manter eficiência.

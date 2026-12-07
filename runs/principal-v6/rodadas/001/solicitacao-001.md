@@ -1,0 +1,1 @@
+problema: tokens podem ser reutilizados em ambientes não autorizados. objetivo: impedir reuso de tokens em contextos inválidos. contexto: sistemas distribuídos com múltiplas réplicas.

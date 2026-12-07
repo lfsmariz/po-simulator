@@ -1,0 +1,1 @@
+Problema: A falta de suporte a autenticação federada via SSO limita a integração com sistemas externos. Objetivo: Permitir que usuários autentiquem-se via SSO com provedores externos, mantendo a sessão válida. Contexto: A integração com sistemas externos é uma necessidade para escalar e simplificar o fluxo de login entre múltiplas aplicações.

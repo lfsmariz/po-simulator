@@ -1,0 +1,1 @@
+Problema: Sessões inativas ocupam memória desnecessariamente. Objetivo: Limpar sessões inativas automaticamente para otimizar uso de memória. Contexto: Aumento de usuários e necessidade de escalabilidade.

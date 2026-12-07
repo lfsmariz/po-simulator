@@ -1,0 +1,1 @@
+problema: Falhas em réplicas podem causar perda de sessões ativas. objetivo: Garantir que sessões sejam mantidas mesmo em caso de falhas em réplicas. contexto: Sistema deve suportar tolerância a falhas em ambientes distribuídos.

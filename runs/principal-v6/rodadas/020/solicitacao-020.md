@@ -1,0 +1,1 @@
+problema: A falta de visibilidade sobre o uso de sessões dificulta a análise de desempenho e conformidade. objetivo: Gerar relatórios de uso de sessões por usuário e grupo para auxiliar na gestão de SLA e governança. contexto: O sistema deve oferecer relatórios detalhados para suportar decisões gerenciais e garantir a conformidade com políticas de segurança.

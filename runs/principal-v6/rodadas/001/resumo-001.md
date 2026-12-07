@@ -1,0 +1,14 @@
+# Objetivo
+Manter sessões utilizáveis entre requisições autenticadas.
+## Fatos da implementação V000
+Uma instância guarda sessões na memória do processo.
+## Garantias vigentes
+BASE-01: login bem-sucedido cria uma sessão.
+BASE-02: sessão válida autoriza a rota protegida.
+BASE-03: logout invalida a sessão correspondente.
+## Preferência
+Manter a operação simples.
+## Pergunta aberta
+Como crescer para várias réplicas preservando a experiência?
+## Alterações já especificadas
+- SPEC-001: Proteção contra reuso de tokens com invalidação por tempo e contexto de origem

@@ -1,0 +1,1 @@
+problema: Dificuldade de interoperabilidade entre versões antigas e novas de clientes e servidores. objetivo: Permitir que sessões criadas em versões antigas sejam lidas e utilizadas em versões mais recentes. contexto: Com a migração e a evolução contínua do sistema, é necessário garantir que sessões sejam compatíveis entre diferentes versões do sistema.

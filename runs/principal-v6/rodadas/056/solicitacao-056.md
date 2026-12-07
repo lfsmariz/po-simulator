@@ -1,0 +1,1 @@
+problema: Falta de conformidade com políticas de governança em sessões. objetivo: Garantir que sessões estejam alinhadas com políticas de governança. contexto: Sistemas multi-tenant e regulamentações de dados exigem controle rígido sobre sessões.

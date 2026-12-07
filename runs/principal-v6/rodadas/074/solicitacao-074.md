@@ -1,0 +1,1 @@
+problema: Falta suporte a autenticação federada em ambientes multi-tenant com validação mútua via API de introspecção. objetivo: Permitir autenticação federada em multi-tenant com validação mútua entre provedores. contexto: Ambientes com múltiplos tenants exigem integração com provedores externos com validação de sessão em tempo real.

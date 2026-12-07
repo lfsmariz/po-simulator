@@ -1,0 +1,1 @@
+problema: Excesso de conexões simultâneas pode comprometer a segurança e o desempenho do sistema. objetivo: Limitar conexões simultâneas por dispositivo e região. contexto: Aumento de atividade em múltiplas regiões e dispositivos.

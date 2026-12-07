@@ -1,0 +1,1 @@
+problema: Incidentes de segurança podem não ser correlacionados com eventos de sessão, dificultando a investigação. objetivo: Detectar e alertar sobre correlações entre eventos de sessão e incidentes de segurança em tempo real. contexto: Aumentar a capacidade de diagnóstico e resposta a ameaças com base em dados de sessão.

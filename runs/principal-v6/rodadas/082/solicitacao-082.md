@@ -1,0 +1,1 @@
+problema: A falta de rastreamento detalhado de origens de acesso dificulta a auditoria de sessões. objetivo: Implementar auditoria com rastreamento de origem e detecção de acessos não autorizados. contexto: Com o crescimento do sistema, é necessário aumentar a transparência e a segurança em auditorias de sessões.

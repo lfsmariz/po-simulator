@@ -1,0 +1,1 @@
+problema: Aumento de riscos de acessos não autorizados em regiões com alta vulnerabilidade. objetivo: Priorizar sessões com base em segurança e latência para reduzir riscos. contexto: Controle de acesso contextual e geolocalização são já implementados, mas não há priorização de sessões com base em segurança e latência.

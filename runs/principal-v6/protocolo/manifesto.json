@@ -1,0 +1,66 @@
+{
+  "areas": [
+    "segurança de tokens e proteção contra sequestro ou reuso",
+    "controle de dispositivos e sessões simultâneas por usuário",
+    "auditoria, trilha de eventos e rastreabilidade",
+    "observabilidade, métricas, alertas e diagnóstico",
+    "experiência do usuário (notificações, renovação transparente e autogestão)",
+    "administração, suporte operacional e ferramentas para operadores",
+    "resiliência, tolerância a falhas e degradação graciosa",
+    "operação distribuída, múltiplas réplicas e consistência",
+    "políticas de expiração, janelas de uso e ciclo de vida",
+    "revogação granular, quarentena e resposta a incidentes",
+    "privacidade, minimização de dados e retenção (LGPD)",
+    "rate limiting, detecção de anomalias e prevenção de abuso",
+    "controle de acesso contextual (IP, geolocalização, escopos e papéis)",
+    "integração externa (webhooks, APIs de introspecção e federação/SSO)",
+    "configuração dinâmica, políticas por perfil ou tenant",
+    "migração, versionamento de formato de sessão e compatibilidade retroativa",
+    "desempenho, uso de memória e limites de armazenamento",
+    "recuperação pós-falha, continuidade operacional e failover",
+    "automação de manutenção, saneamento e ciclos de limpeza",
+    "governança, quotas, SLA e relatórios gerenciais"
+  ],
+  "attempts_per_invocation": 3,
+  "backend": {
+    "backend": "ollama",
+    "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "model": "qwen3:8b",
+    "quantization": "Q4_K_M",
+    "version": "0.40.21"
+  },
+  "generator_sha256": "7360e7156f680f516d361a7c5521b65488a33f674e1802e2236331c4c5f92d90",
+  "options": {
+    "num_ctx": 5120,
+    "num_predict": 1800,
+    "seed": 42,
+    "temperature": 0.8
+  },
+  "prompt_sha256": "d4cde1ef09097faffe137d775c58238a6828873978c22ac06059ea4fe9dccf0f",
+  "protocol": 6,
+  "rounds": 100,
+  "schema": {
+    "additionalProperties": false,
+    "properties": {
+      "resumo_rodada": {
+        "type": "string"
+      },
+      "solicitacao": {
+        "type": "string"
+      },
+      "spec": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "solicitacao",
+      "spec",
+      "resumo_rodada"
+    ],
+    "type": "object"
+  },
+  "seed_sha256": "bcc370a91e485f6788c1229d5490308c4c32ec7a9441ff2d97e1a0adb2026b46",
+  "spec_max_words": 200,
+  "summary_line_chars": 140,
+  "think": false
+}

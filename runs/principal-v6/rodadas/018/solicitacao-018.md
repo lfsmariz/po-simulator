@@ -1,0 +1,1 @@
+problema: Falhas em instâncias podem causar interrupções sem alternativa confiável. objetivo: Implementar failover automático que priorize réplicas com menor carga e maior confiabilidade. contexto: Sistema deve manter sessões utilizáveis durante falhas e garantir continuidade operacional.

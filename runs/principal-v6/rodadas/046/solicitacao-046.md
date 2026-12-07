@@ -1,0 +1,1 @@
+Problema: Operadores não possuem controle granular sobre sessões em sua área de responsabilidade. Objetivo: Permitir que operadores gerenciem sessões por grupo, atribuindo permissões e recebendo notificações de ações. Contexto: Aumentar a eficiência operacional e a responsabilidade nos ambientes com múltiplos usuários e permissões.

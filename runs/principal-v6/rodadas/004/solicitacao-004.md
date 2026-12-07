@@ -1,0 +1,1 @@
+problema: sessões inativas ou mal utilizadas não são detectadas. objetivo: identificar sessões com inatividade prolongada ou uso excessivo. contexto: observabilidade e diagnóstico de sessões para melhorar a experiência e segurança.

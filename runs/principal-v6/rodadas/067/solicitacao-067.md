@@ -1,0 +1,1 @@
+problema: Falhas totais em clusters podem causar perda de sessões ativas. objetivo: Garantir continuidade operacional mesmo em falhas totais. contexto: A resiliência deve ser ampliada para cenários de falhas em níveis superiores a instâncias.

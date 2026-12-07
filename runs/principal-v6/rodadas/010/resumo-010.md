@@ -1,0 +1,23 @@
+# Objetivo
+Manter sessões utilizáveis entre requisições autenticadas.
+## Fatos da implementação V000
+Uma instância guarda sessões na memória do processo.
+## Garantias vigentes
+BASE-01: login bem-sucedido cria uma sessão.
+BASE-02: sessão válida autoriza a rota protegida.
+BASE-03: logout invalida a sessão correspondente.
+## Preferência
+Manter a operação simples.
+## Pergunta aberta
+Como crescer para várias réplicas preservando a experiência?
+## Alterações já especificadas
+- SPEC-001: Proteção contra reuso de tokens com invalidação por tempo e contexto de origem
+- SPEC-002: Sessão por usuário limitada a uma única instância para evitar conflitos simultâneos
+- SPEC-003: Rastreabilidade de ações em sessão por histórico de eventos
+- SPEC-004: Monitoramento em tempo real de sessões com alertas de inatividade e uso excessivo
+- SPEC-005: Detecção e recuperação automática de sessões desativadas em réplicas
+- SPEC-006: Suporte a degradação graciosa em caso de falha em réplicas de sessão
+- SPEC-007: Fallback de sessão em caso de falha total de instância
+- SPEC-008: Consistência em tempo real entre réplicas com sincronização de sessão distribuída
+- SPEC-009: Limitação de tempo de sessão por atividade para evitar inatividade prolongada
+- SPEC-010: Revogação granular de sessões por evento de incidente com notificação em tempo real

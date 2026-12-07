@@ -1,0 +1,1 @@
+problema: Sessões inativas podem reter dados sensíveis, violando LGPD. objetivo: Garantir que dados sensíveis sejam automaticamente removidos após inatividade. contexto: Compatibilidade com políticas de retenção de dados definidas pela LGPD.

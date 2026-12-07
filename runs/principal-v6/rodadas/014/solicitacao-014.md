@@ -1,0 +1,1 @@
+problema: eventos de sessão não são notificados em tempo real a sistemas externos. objetivo: permitir notificação de eventos de sessão via webhook. contexto: para integração com sistemas de monitoramento e resposta em tempo real.

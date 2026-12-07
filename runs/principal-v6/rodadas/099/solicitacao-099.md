@@ -1,0 +1,1 @@
+problema: Dados sensíveis em sessões inativas podem gerar risco de exposição mesmo após expiração. objetivo: Garantir que dados sensíveis sejam removidos automaticamente em ciclos de limpeza, independentemente do tempo de inatividade. contexto: Sessões podem conter dados pessoais, financeiros ou confidenciais que não devem ser armazenados por mais tempo do que necessário.

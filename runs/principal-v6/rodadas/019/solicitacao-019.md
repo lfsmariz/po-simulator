@@ -1,0 +1,1 @@
+problema: Sessões inativas ocupam memória sem contribuir para a experiência do usuário. objetivo: Reduzir o uso de recursos com limpeza automática de sessões inativas. contexto: Sistemas com alta carga de sessões e múltiplas réplicas demandam otimização contínua.

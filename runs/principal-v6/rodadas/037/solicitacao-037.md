@@ -1,0 +1,1 @@
+problema: Sistemas com alta concorrência podem exceder limites de memória e armazenamento. objetivo: Limitar o uso de memória e armazenamento de sessões em ambientes com alta concorrência. contexto: Instâncias em clusters com múltiplas réplicas e grandes volumes de sessões simultâneas.

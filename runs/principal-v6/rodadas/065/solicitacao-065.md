@@ -1,0 +1,1 @@
+problema: A falta de notificações contextualizadas e proativas dificulta a autogestão do usuário e a mitigação de riscos. objetivo: Oferecer notificações personalizadas com sugestões de ação claras e imediatas para melhorar a experiência do usuário. contexto: Sistemas distribuídos com múltiplas réplicas e riscos de segurança e inatividade.

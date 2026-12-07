@@ -1,0 +1,1 @@
+problema: Sessões podem ser compartilhadas ou reutilizadas por múltiplos dispositivos, comprometendo a segurança. objetivo: Detectar e bloquear sessões que sejam utilizadas simultaneamente por dispositivos diferentes. contexto: Com a crescente popularidade de dispositivos móveis e múltiplas conexões, é necessário reforçar a proteção contra abuso de sessões.

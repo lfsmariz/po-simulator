@@ -1,0 +1,1 @@
+problema: A falta de integração padronizada entre sistemas reduz a confiabilidade e a interoperabilidade das sessões. objetivo: Permitir a validação e compartilhamento de sessões entre sistemas via API de introspecção. contexto: Sistemas externos precisam verificar a validade e permissões de sessões para integração segura.

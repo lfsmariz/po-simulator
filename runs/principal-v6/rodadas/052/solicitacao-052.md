@@ -1,0 +1,1 @@
+problema: Ataques de força bruta podem comprometer sessões e exceder limites de segurança. objetivo: Detectar e bloquear ataques de força bruta em tempo real. contexto: Sistemas com sessões autenticadas devem proteger-se contra tentativas repetidas de acesso inválido.
