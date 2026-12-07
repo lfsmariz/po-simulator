@@ -58,7 +58,7 @@ python3 simulador.py corridas/piloto --rodadas 5
 python3 simulador.py corridas/principal --rodadas 100
 ~~~
 
-Inspecione o piloto antes da corrida principal. Cada chamada usa o papel fixo, o número e o resumo imediatamente anterior. Após erro estrutural, a repetição pode incluir a mensagem de formato. O cliente envia JSON Schema, think=false, contexto 4096 e saída máxima de 1800 tokens. O resumo tem limite distinto de 1800 caracteres. A seed de inferência não garante resultados idênticos.
+Inspecione o piloto antes da corrida principal. Cada chamada usa o papel fixo, o número, o foco temático rotativo da rodada e o resumo imediatamente anterior, pedindo uma nova funcionalidade ainda ausente da lista e exigindo `resumo_rodada` em linha única de até 140 caracteres (`SPEC-NNN: síntese objetiva`), que é anexada automaticamente ao `resumo-NNN.md` acumulado mantendo todas as funcionalidades anteriores visíveis ao longo das 100 rodadas. Resumos repetidos ou quase-duplicados são rejeitados; após erro estrutural ou repetição, a repetição alterna o foco temático e inclui a mensagem de ajuste obrigatório. O cliente envia JSON Schema, think=false, contexto 5120, temperatura 0.8 e saída máxima de 1800 tokens. A seed varia de forma determinística por rodada e tentativa (a partir da base 42), o que não garante resultados idênticos entre diferentes execuções ou hardwares.
 
 ## Limite de palavras por spec
 
